@@ -91,3 +91,8 @@
 - My Approach: If n is even, return true. If n is odd, return false. Alice wins when the given number is even because she can always choose an odd divisor to make the remaining number odd and force the opponent into a losing position.
 - Time Complexity: O(1)
 - Space Complexity: O(1)
+
+#### Remove Duplicates from Sorted Array II(80)
+- My Approach: - Use two pointers: i to track the position of the next element and j to traverse the array. Allow each element to appear at most twice by checking nums[j] != nums[i-2]. If the condition is true, update the array and increment i. Finally, return i as the new length.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
