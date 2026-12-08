@@ -80,3 +80,9 @@
 - My Approach: Use a loop to add the previous two step counts and update the values until reaching step n.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### Day-12
+#### Nim Game(292)
+- My Approach: If n is divisible by 4, return false. Otherwise, return true. The player who faces a multiple of 4 stones will lose if both players play optimally.
+- Time Complexity: O(1)
+- Space Complexity: O(1)
