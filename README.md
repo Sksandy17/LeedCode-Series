@@ -86,3 +86,8 @@
 - My Approach: If n is divisible by 4, return false. Otherwise, return true. The player who faces a multiple of 4 stones will lose if both players play optimally.
 - Time Complexity: O(1)
 - Space Complexity: O(1)
+
+#### Divisor Game(1025)
+- My Approach: If n is even, return true. If n is odd, return false. Alice wins when the given number is even because she can always choose an odd divisor to make the remaining number odd and force the opponent into a losing position.
+- Time Complexity: O(1)
+- Space Complexity: O(1)
