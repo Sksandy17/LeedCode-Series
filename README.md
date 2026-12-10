@@ -96,3 +96,9 @@
 - My Approach: - Use two pointers: i to track the position of the next element and j to traverse the array. Allow each element to appear at most twice by checking nums[j] != nums[i-2]. If the condition is true, update the array and increment i. Finally, return i as the new length.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### Day-13
+#### Valid Palindrome(125)
+- My Approach: Use two pointers, one at the beginning and another at the end of the string. Skip special characters, convert both characters to lowercase, and compare them; if all characters match, return true, otherwise return false.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
