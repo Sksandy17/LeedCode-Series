@@ -102,3 +102,13 @@
 - My Approach: Use two pointers, one at the beginning and another at the end of the string. Skip special characters, convert both characters to lowercase, and compare them; if all characters match, return true, otherwise return false.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+#### Number of Good Pairs(1512)
+- My Approach: Compare each element with the remaining elements using two nested loops. If both elements are equal, increment the count and return the total number of good pairs.
+- Time Complexity: O(n^2)
+- Space Complexity: O(1)
+
+#### Find if Digit Game Can Be Won(3232)
+- My Approach: Calculate the sum of single-digit numbers and double-digit numbers separately using a loop. If both sums are different, return true; otherwise, return false.
+- Time Complexity: O(n)
+- Space Complexity: O(1)
