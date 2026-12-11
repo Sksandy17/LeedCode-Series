@@ -112,3 +112,9 @@
 - My Approach: Calculate the sum of single-digit numbers and double-digit numbers separately using a loop. If both sums are different, return true; otherwise, return false.
 - Time Complexity: O(n)
 - Space Complexity: O(1)
+
+### Day-14
+#### Count of Matches in Tournament(1688)
+- My Approach: If the number of teams is even, half of the teams play matches; if odd, one team gets a bye and the remaining teams play. Add the matches in each round and continue until only one team remains.
+- Time Complexity: O(log n)
+- Space Complexity: O(1)
